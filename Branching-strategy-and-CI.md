@@ -4,11 +4,11 @@ We follow [Gitflow Workflow](https://nvie.com/posts/a-successful-git-branching-m
 
 Below you can found more details about branching:
 
-master The master branch is a "production" branch and only used for deployments of new versions.
+- `Main` The master branch is a "production" branch and only used for deployments of new versions.
 
-develop Our development main branch. All feature branches/pull requests should be merged into this branch. When submitting a pull request, please set this branch as a target.
+- `Develop` development main branch. All feature branches/pull requests should be merged into this branch. When submitting a pull request, please set this branch as a target.
 
-feature/bug branches These are separate branches that will be merged into the develop branch when they are ready.
+- `Feature/bug` branches These are separate branches that will be merged into the develop branch when they are ready.
 
 # Continuous integration
 The develop branch is automatically built with CircleCI for every new commit.
